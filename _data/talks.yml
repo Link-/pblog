@@ -1,3 +1,10 @@
+- title: "How GitHub Actions Scales to 350M Jobs a Day and What Breaks"
+  event: "Engineered Podcast"
+  type: "Podcast Guest"
+  date: "Nov 27, 2026"
+  iso_date: "2026-11-27"
+  url: "https://youtu.be/W6cJ7kUWofs?si=VZNjc0BjTzkFd0Vk"
+
 - title: "Building Without the Buzzwords: Real Talk on System Design with Bassem Dghaidi"
   event: "Overcommitted Podcast"
   type: "Podcast Guest"
