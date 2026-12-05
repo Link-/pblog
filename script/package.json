@@ -8,9 +8,9 @@
     "node": ">=24"
   },
   "dependencies": {
-    "handlebars": "^4.7.9",
+    "handlebars": "^4.7.10",
     "parse-md": "^3.0.3",
-    "puppeteer": "^25.12.0",
+    "puppeteer": "^25.18.1",
     "reading-time": "^1.5.0"
   },
   "scripts": {
@@ -29,6 +29,6 @@
   },
   "homepage": "https://github.com/Link-/pblog#readme",
   "allowScripts": {
-    "puppeteer@25.12.0": true
+    "puppeteer@25.18.1": true
   }
 }
